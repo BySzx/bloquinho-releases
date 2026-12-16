@@ -12,6 +12,11 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.11.0] - 2026-12-16
+
+### Adicionado
+- Clicar num link de imagem abre ela numa janelinha dentro do app; clicar na imagem amplia para o tamanho real. O botão "Abrir no navegador" continua disponível.
+
 ## [0.10.0] - 2026-12-16
 
 ### Alterado
