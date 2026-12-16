@@ -1,1 +1,106 @@
-# bloquinho-releases
+# Bloquinho
+
+Chat entre amigos com a cara do Bloco de notas do Windows.
+
+## Baixar
+
+Pegue o instalador `Bloco.de.notas_x.y.z_x64-setup.exe` na [última versão](https://github.com/BySzx/bloquinho-releases/releases/latest). Ele instala só pro seu usuário, sem pedir administrador.
+
+Primeira vez: digite `/nick seu_nome` e depois `/sala codigo`. `/ajuda` mostra todos os comandos.
+
+Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/novidades` mostra o que mudou.
+
+# Changelog
+
+## [0.9.0] - 2026-12-16
+
+### Adicionado
+- `/novidades` mostra o que mudou nas últimas 3 versões; `/novidades tudo` mostra todas.
+- Ajuda > Novidades faz o mesmo pelo menu.
+- Depois de atualizar, o app avisa a versão nova e lembra do `/novidades`.
+
+## [0.8.0] - 2026-12-15
+
+### Adicionado
+- `/mini`: janela pequena no canto inferior direito, sempre por cima, mostrando só as últimas linhas. `/mini` de novo volta ao tamanho e posição anteriores (e maximizada, se estava).
+- Ctrl+F abre o "Localizar" no estilo do Bloco de notas. Enter procura de baixo pra cima, Shift+Enter ao contrário, F3 continua, Esc fecha. No disfarce, busca no texto falso.
+- `/ponto`: manda pra sala quem chegou primeiro, a lista de chegadas e quem saiu por último no dia. Zera à meia-noite.
+
+## [0.7.1] - 2026-12-15
+
+### Corrigido
+- A linha de não lidas não encosta mais no contador `N novas ↓`.
+
+## [0.7.0] - 2026-12-15
+
+### Adicionado
+- Contador `N novas ↓` no fim da linha de não lidas; clicar leva pro fim da conversa.
+- A linha de não lidas some sozinha após 15 segundos com a janela em foco.
+
+## [0.6.0] - 2026-12-15
+
+### Adicionado
+- `/r` sozinho mostra um checkbox em cada mensagem pra escolher qual responder (clique ou setas + Enter, Esc cancela).
+
+## [0.5.0] - 2026-12-15
+
+### Adicionado
+- Duplo clique numa mensagem responde citando ela.
+- `/r nome texto` cita a última mensagem daquela pessoa.
+- `/r 3 texto` cita a 3ª mensagem de baixo pra cima.
+
+## [0.4.0] - 2026-12-15
+
+### Adicionado
+- Seta pra cima com o campo vazio edita a sua última mensagem, que ganha `(editado)` pra todos.
+- `/apagar` some com a sua última mensagem pra todos.
+- `/sigilo texto`: mensagem aparece como `********` e revela com Ctrl+clique por 15 segundos.
+- `/sextou [hh:mm]`: manda quanto falta pro fim do expediente (com "SEXTOU!" na sexta).
+- Linha preta discreta separando as mensagens lidas das novas.
+
+### Removido
+- Reações com `+1`, `kkk` e `^`; voltam a ser mensagens normais.
+
+## [0.3.0] - 2026-12-15
+
+### Adicionado
+- `/auto minutos`: entra no disfarce sozinho depois de X minutos sem mexer.
+- `/foco`: entra no disfarce ao trocar de janela.
+- `/disfarce 1|2|3|auto`: três textos falsos (ticket, ata de reunião, tarefas), fixos ou sorteados.
+- `/r texto` responde citando a última mensagem; linhas com `>` viram citação.
+- `@nome` e `@todos` tocam o som e piscam o título de quem foi mencionado.
+- `/ausente motivo` e `/voltei`; o status aparece no `/quem`.
+- Quem entra na sala recebe as últimas 20 mensagens de quem já estava, sem banco.
+
+## [0.2.1] - 2026-12-15
+
+### Alterado
+- O som passou a ser o de mensagem instantânea do Windows.
+- Com o Bloco de notas em foco, nenhum som toca.
+
+## [0.2.0] - 2026-12-15
+
+### Adicionado
+- Som de notificação do Windows a cada mensagem nova, tocando só uma vez por pessoa até você ler ou responder.
+- Exibir > Som de Notificação liga e desliga o som.
+
+## [0.1.2] - 2026-12-15
+
+### Adicionado
+- Atualização assinada pelo botão em Ajuda > Sobre o Bloco de notas > Atualizar.
+
+## [0.1.1] - 2026-12-15
+
+### Corrigido
+- A tecla "f" não digitava.
+- Acentos e AltGr no teclado ABNT2.
+
+## [0.1.0] - 2026-12-15
+
+### Adicionado
+- Chat em tempo real por salas com código (Supabase Realtime), sem banco de mensagens.
+- Visual do Bloco de notas do Windows 10, com menus, barra de status e zoom.
+- Comandos `/nick`, `/sala`, `/quem`, `/cutucar`, `/limpar` e `/ajuda`.
+- Imagens com Ctrl+V enviadas como link; Ctrl+clique abre links.
+- Indicador de digitando (`...`) e `*` no título quando chega mensagem.
+- Modo disfarce com Esc duas vezes e atalho global Ctrl+Shift+H.
