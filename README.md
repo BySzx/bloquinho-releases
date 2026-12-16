@@ -12,6 +12,15 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.12.0] - 2026-12-16
+
+### Adicionado
+- Atualização automática: o app procura versão nova 1 minuto depois de abrir e a cada 6 horas, baixa em segundo plano e instala sozinho quando você fica 10 minutos sem mexer. Se estava no disfarce, volta no disfarce.
+- "Lucas" escrito com "c" vira "Lukas" automaticamente, nas mensagens, edições e apelidos (mantém maiúsculas: Lucas → Lukas, LUCAS → LUKAS). Mensagens de quem ainda não atualizou também aparecem corrigidas.
+
+### Alterado
+- O instalador das atualizações roda em modo silencioso, sem janela de progresso.
+
 ## [0.11.0] - 2026-12-16
 
 ### Adicionado
