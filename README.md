@@ -12,6 +12,14 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.13.0] - 2026-12-16
+
+### Adicionado
+- Zoom com a roda do mouse na janela de imagem, centrado onde o mouse está (até 10x). Com zoom, arrastar move a imagem; duplo clique volta ao tamanho ajustado.
+
+### Removido
+- O clique simples na imagem para ver o tamanho real, substituído pelo zoom com a roda.
+
 ## [0.12.0] - 2026-12-16
 
 ### Adicionado
