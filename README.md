@@ -12,6 +12,11 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.10.0] - 2026-12-16
+
+### Alterado
+- Ajuda e Novidades abrem numa janela, igual à do Sobre, em vez de escrever no chat. A janela de Novidades tem o botão "Ver todas".
+
 ## [0.9.0] - 2026-12-16
 
 ### Adicionado
