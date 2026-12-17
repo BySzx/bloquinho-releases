@@ -14,11 +14,6 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
-## [0.14.0] - 2026-12-17
-
-### Adicionado
-- Versão Android (APK), publicada junto com cada release. No celular, dois toques na barra de status entram e saem do disfarce, e "Baixar versão nova" no Sobre abre a página de downloads.
-
 ## [0.13.0] - 2026-12-16
 
 ### Adicionado
