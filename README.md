@@ -6,8 +6,6 @@ Chat entre amigos com a cara do Bloco de notas do Windows.
 
 Pegue o instalador `Bloco.de.notas_x.y.z_x64-setup.exe` na [última versão](https://github.com/BySzx/bloquinho-releases/releases/latest). Ele instala só pro seu usuário, sem pedir administrador.
 
-No Android, baixe o `Bloquinho_x.y.z.apk` da mesma página e abra no celular (permita instalar de fontes desconhecidas quando ele pedir).
-
 Primeira vez: digite `/nick seu_nome` e depois `/sala codigo`. `/ajuda` mostra todos os comandos.
 
 Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/novidades` mostra o que mudou.
