@@ -12,6 +12,17 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.18.0] - 2026-12-21
+
+### Adicionado
+- Pong: mouse pra frente e pra trás aproxima ou afasta a raquete da mesa. Contra corte, a bola quase para depois do quique, então é preciso chegar perto da mesa.
+- Pong: a deixadinha agora finge uma cortada, com a raquete armando o golpe grande antes de largar a bola curta.
+- `/pong ranking` agora é da sala inteira na semana (vitórias e partidas), salvo no servidor, mesmo de quem está offline.
+
+### Alterado
+- Pong: a área de batida agora bate com o tamanho da raquete desenhada, e a raquete sobe até a altura da bola.
+- Pong: o replay mostra os 3 últimos segundos do ponto em câmera lenta, e um clique pula o replay.
+
 ## [0.17.1] - 2026-12-21
 
 ### Alterado
