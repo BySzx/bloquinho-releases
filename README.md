@@ -12,6 +12,14 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.16.0] - 2026-12-21
+
+### Adicionado
+- `/pong`: pingue-pongue escondido no Bloquinho, visto de trás da sua raquete, contra o computador ou contra um amigo com `/pong nome` (`/pong aceitar` ou `/pong recusar` pra responder).
+- Regras de verdade: o saque quica primeiro do seu lado e depois do outro, a bola tem que quicar uma vez do lado de quem recebe, e é ponto do adversário se ela for pra fora, bater na rede, quicar do lado errado ou quicar duas vezes. Partida até 11, com 2 de vantagem, e o saque troca a cada 2 pontos (a cada ponto no 10 x 10).
+- Bola com altura e sombra, quicando na mesa, e sons de quique, raquetada e rede.
+- O mouse fica travado dentro do jogo enquanto você joga; Esc solta e fecha, Esc Esc já cai no disfarce.
+
 ## [0.13.0] - 2026-12-16
 
 ### Adicionado
