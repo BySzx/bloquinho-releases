@@ -12,6 +12,14 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.18.2] - 2026-12-21
+
+### Adicionado
+- Pong: bola cruzada. Bater com a raquete em movimento manda a bola na diagonal, para o lado do movimento. O bloqueio continua reto.
+
+### Corrigido
+- Pong: dá pra acertar a bola com a raquete em movimento rápido. Antes ela passava "através" da bola entre um quadro e outro.
+
 ## [0.18.1] - 2026-12-21
 
 ### Corrigido
