@@ -12,6 +12,22 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.17.0] - 2026-12-21
+
+### Adicionado
+- Golpes no pong: botão esquerdo segurado é cortada (carrega com uma barrinha na raquete, e segurar demais sai torto), direito é corte (bola lenta que freia no quique), os dois juntos são topspin (bola que cai rápido e acelera no quique), clique rápido é bloqueio e dois cliques são deixadinha. Clicar fora da hora é raquetada no vento.
+- Efeito lateral: mexer o mouse na hora da batida faz a bola fazer curva e espirrar no quique.
+- Efeito tem resposta: devolver corte sem cuidado vai pra rede e devolver topspin sem cuidado vai pra fora; bloqueio e o golpe certo neutralizam.
+- Saque com efeito: no seu saque, o clique escolhe o tipo (esquerdo segurado rápido, direito corte, os dois topspin).
+- Bola mostra o giro com uma faixa colorida e deixa rastro quando está rápida.
+- Raquetes de verdade, com cabo e borracha, que inclinam com o movimento e balançam na batida.
+- Mesa com reflexo de luz, sombra da rede, chão em volta e marca do quique.
+- Câmera acompanha a sua raquete e dá um zoom nos pontos decisivos.
+- Replay em câmera lenta depois de pontos bonitos.
+- Computador com níveis: `/pong cpu fácil`, `médio` ou `difícil` (o difícil usa efeito).
+- Estatísticas no fim da partida: maior troca, pontos de cortada e aces.
+- `/pong ranking`: vitórias online da semana de quem está na sala.
+
 ## [0.16.0] - 2026-12-21
 
 ### Adicionado
