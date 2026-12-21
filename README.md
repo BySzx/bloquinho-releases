@@ -12,6 +12,12 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.17.1] - 2026-12-21
+
+### Alterado
+- Raquetes no estilo retrô: madeira com veios e face de lixa fosca (vermelha a sua, escura a do adversário).
+- Mesa com textura fosca e rede com malha de verdade.
+
 ## [0.17.0] - 2026-12-21
 
 ### Adicionado
