@@ -12,6 +12,19 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.21.0] - 2026-12-22
+
+### Adicionado
+- Termo do dia (`/termo`): uma palavra de 5 letras por dia, a mesma pra todo mundo, 6 tentativas. O resultado sai no chat sem entregar a palavra.
+- Termo de geografia (`/geo`): adivinhe o país do dia. Cada chute mostra a distância, a direção e o quanto você chegou perto.
+- 21 (`/21`): mesa de blackjack contra a banca, sozinho ou com até 7 pessoas. Dá pra pedir, parar, dobrar e dividir. As fichas são de mentira.
+- Stop (`/stop`): 5 letras sorteadas e 6 temas. Quem termina grita STOP, e a mesa vota no que não vale.
+- Forca (`/forca`): direto no chat, por tema ou com a sua palavra. Letra sozinha vira chute, e `/chute palavra` arrisca tudo.
+- `/discreto` liga e desliga o modo só texto em todos esses jogos.
+
+### Alterado
+- Menu de jogos refeito, com tudo na mesma lista.
+
 ## [0.20.0] - 2026-12-22
 
 ### Adicionado
