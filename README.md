@@ -12,6 +12,18 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.20.0] - 2026-12-22
+
+### Adicionado
+- UNO em modo discreto: a partida vira só texto, com cara de anotação, e joga pelo teclado. Liga com `/uno discreto`, no botão Discreto da mesa ou no menu de jogos. `/uno normal` volta. Dá pra misturar: cada um joga no modo que quiser.
+
+### Alterado
+- UNO: sem tempo pra jogar. A mesa espera cada um pelo tempo que for. Depois de 2 minutos, o dono da mesa pode pular a vez.
+- UNO: agora só existe uma maldição por partida, e só quem está com ela sabe.
+
+### Corrigido
+- UNO: na tela de vitória, os botões do topo (Sair, Esconder) não funcionavam.
+
 ## [0.19.0] - 2026-12-22
 
 ### Adicionado
