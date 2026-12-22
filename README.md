@@ -12,6 +12,17 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.19.0] - 2026-12-22
+
+### Adicionado
+- UNO Rivals, refeito do zero dentro do Bloquinho: `/uno` abre a mesa da sala, de 2 a 10 jogadores, só online.
+- Todas as regras da casa: acumular +2 e +4, corte, cartas iguais juntas, regra do nove, gritar UNO e pegar quem esqueceu, descartar cor, trocar mãos, maldição e taxação. `/uno regras` explica tudo.
+- A partida roda de fundo: quem sai continua no jogo e a mesa espera na vez dele. Se todo mundo sair, ela fica guardada por 7 dias e volta de onde parou.
+- Avisos no chat pra quem está fora da mesa: sua vez, lembrete de tempos em tempos e quem está ganhando.
+- `/uno ranking`: XP, patentes, títulos, sequências, histórico, números e hall da fama por mês. Apostas de XP antes da partida.
+- `/uno evento` e `/uno desafio` sorteiam um evento ou desafio.
+- Menu de jogos em Arquivo > Configurar Página... (ou `/jogos`), com UNO e pingue-pongue.
+
 ## [0.18.2] - 2026-12-21
 
 ### Adicionado
