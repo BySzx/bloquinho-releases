@@ -12,6 +12,12 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.21.1] - 2026-12-24
+
+### Corrigido
+- Termo de geografia: as setas agora apontam como no mapa plano. Antes seguiam a rota do avião, que faz curva, e confundiam em distâncias longas.
+- Termo de geografia: a seta aponta no ângulo exato, e não só em 8 direções. No modo discreto são 16 (SE, LSE, SSE...).
+
 ## [0.21.0] - 2026-12-22
 
 ### Adicionado
