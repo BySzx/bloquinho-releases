@@ -12,6 +12,16 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.22.0] - 2026-12-25
+
+### Adicionado
+- Luta 1x1 (`/luta`): 12 personagens, cada um com golpes, ultimate e cena de KO próprios, em 6 arenas.
+- Contra alguém online: `/luta nome` chama, `/luta aceitar` entra. Os dois precisam estar nesta versão.
+- Contra o computador: fácil, médio ou difícil.
+- Arcade (`/luta arcade`): sete lutas seguidas. Dá pra sair e continuar depois, e o seu recorde fica guardado.
+- Ajustes da luta: volume, música (vem desligada), cenas de KO e troca de teclas.
+- Esc pausa. Esc duas vezes esconde tudo na hora.
+
 ## [0.21.1] - 2026-12-24
 
 ### Corrigido
