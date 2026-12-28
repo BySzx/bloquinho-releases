@@ -12,6 +12,16 @@ Já tem instalado? Ajuda > Sobre o Bloco de notas > Atualizar. Dentro do app, `/
 
 # Changelog
 
+## [0.23.0] - 2026-12-28
+
+### Adicionado
+- Termo e termo de geografia agora têm duas rodadas por dia: uma palavra e um país novos às 6h e às 15h.
+
+### Alterado
+- A rodada não vira mais à meia-noite. A das 15h vale até as 6h do dia seguinte.
+- A sequência só zera se você errar ou deixar passar duas rodadas seguidas sem acertar.
+- Se a rodada virar com o jogo aberto, ele avisa e começa a nova.
+
 ## [0.22.0] - 2026-12-25
 
 ### Adicionado
